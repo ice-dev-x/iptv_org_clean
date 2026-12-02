@@ -139,8 +139,6 @@ http://45.171.108.253:8888/RTS/index.m3u8
 http://45.224.97.181:9999/RTS/index.m3u8
 #EXTINF:-1 tvg-id="ch-1d5d4861e2ef9a80" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",RTS (720p)
 http://157.100.248.242:8080/RTSHD/index.m3u8
-#EXTINF:-1 tvg-id="ch-e9d4409bc355ea4e" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",RTS (480p)
-https://d2w3o8zn50cs1k.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="ch-6faaffd19467aa7d" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",RTU (1080p)
 http://45.224.97.181:9999/RTU/index.m3u8
 #EXTINF:-1 tvg-id="ch-e1899cf9ac4f4677" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",RTU (1080p) [Not 24/7]
@@ -187,8 +185,6 @@ https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 http://45.224.97.181:9999/TVC/index.m3u8
 #EXTINF:-1 tvg-id="ch-d2820291e70eac8a" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",TVC (720p)
 http://157.100.248.242:8080/TVCHD/index.m3u8
-#EXTINF:-1 tvg-id="ch-6fd5b791606bb0ba" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",TVC (480i)
-https://d2m7i0pvomh4vg.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="ch-0f0490a2b7498533" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",TvOro (1080p)
 http://45.187.0.19:9090/tvusa/index.m3u8
 #EXTINF:-1 tvg-id="ch-172bc7976a7721b3" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",UEBI TV Online (720p) [Not 24/7]
