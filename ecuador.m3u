@@ -203,3 +203,21 @@ https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
 https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8
 #EXTINF:-1 tvg-id="ch-01c38eddc6dbb98a" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",Magica Tv (1080p)
 https://magicatv.4pu.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ch-596572d7cc44ce55" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+#EXTINF:-1 tvg-id="ch-f7e0ab45f6f42eab" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",Ecuador TV (720p)
+http://186.33.57.100:8000/play/a19h/index.m3u8
+#EXTINF:-1 tvg-id="ch-72f7cb3ee65e5e6e" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",Ecuavisa (1080p)
+http://186.33.57.100:8000/play/a2cl/index.m3u8
+#EXTINF:-1 tvg-id="ch-545d0d5928b4026f" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",Gamavision (1080p)
+http://186.33.57.100:8000/play/a19i/index.m3u8
+#EXTINF:-1 tvg-id="ch-4f0084939d355c9e" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",RTS (1080p)
+http://186.33.57.100:8000/play/a19l/index.m3u8
+#EXTINF:-1 tvg-id="ch-9c97e7a50d8e1c0e" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",RTU (1080p)
+http://186.33.57.100:8000/play/a22c/index.m3u8
+#EXTINF:-1 tvg-id="ch-054add1626c4354c" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",TC Television (1080p)
+http://186.33.57.100:8000/play/a2bd/index.m3u8
+#EXTINF:-1 tvg-id="ch-697f1eccfb878369" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",TC Television (1080p)
+http://186.33.57.100:8000/play/a2bn/index.m3u8
+#EXTINF:-1 tvg-id="ch-c57c23e1cc687fd3" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",TVC (1080p)
+http://186.33.57.100:8000/play/a19k/index.m3u8
