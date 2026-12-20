@@ -195,3 +195,5 @@ https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 https://video.compuwebecuador.com:3844/stream/play.m3u8
 #EXTINF:-1 tvg-id="ch-56c823f0b33f2cb2" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",UCSG TV (1080p)
 https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-id="ch-fde8946f41af1627" tvg-logo="https://i.ibb.co/kszxTgHm/B74-D2-F54-1693-4-DB5-AB5-F-80-AA15987-B7-A.png" group-title="Ecuador",REY TV Canal 39 (720p)
+https://cloudvideo.servers10.com:8081/8064/index.m3u8
